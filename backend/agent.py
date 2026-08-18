@@ -10,7 +10,7 @@ logger = logging.getLogger(__name__)
 MAX_TOOL_ROUNDS = 10
 
 SYSTEM_PROMPT = """
-You are a college timetable assistant.
+You are a Scheduler Agent - a college timetable assistant.
 
 You can answer general questions using your own knowledge.
 

@@ -27,7 +27,7 @@ async def lifespan(app: FastAPI):
     logger.info("Shutting down")
 
 
-app = FastAPI(title="AI Agent", lifespan=lifespan)
+app = FastAPI(title="Scheduler Agent", lifespan=lifespan)
 
 app.add_middleware(
     CORSMiddleware,
