@@ -52,7 +52,7 @@ export default function Home() {
 
   return (
     <div className="chat-container">
-      <div className="chat-header">AI Agent - Timetable Assistant</div>
+      <div className="chat-header">Scheduler Agent - Timetable Assistant</div>
 
       <div className="messages">
         {messages.map((msg, i) => (
